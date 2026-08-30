@@ -38,7 +38,7 @@
 
 <br>
 
-#### 🏎️ F1 Pit Wall *(Work in progress)*
+#### 🏎️ [F1 Pit Wall](https://github.com/ritapardo/f1-pitwall-dashboard)
 **Data Analysis & Motorsport**
 *   **Focus:** Data processing platform oriented towards Formula 1.
 *   **Goal:** Business logic design for the extraction, normalization, and interactive visualization of complex statistics from the world championship.
